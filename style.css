@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    text-align: center;
+}
+/* heading styles */
+.head{
+    background-color: rgb(31, 84, 104);
+    color:white;
+    padding:10px;
+}
+/* images styles */
+.images{
+    display:flex;
+    justify-content: center;
+    margin-top: 3rem;
+    gap:40px;
+}
+.images img{
+    border-radius: 50%;
+    background-color: rgb(92, 53, 5);
+    cursor: pointer;
+    border: 1px solid black;
+}
+.images img:active{
+    opacity: 0.5;
+    box-shadow: 10px 10px 10px solid gray;
+}
+
+/* score styles */
+.score{
+    display:flex;
+    justify-content: center;
+    gap:6rem;
+    margin-top: 3rem;
+}
+.you , .comp{
+    font-size: 2rem;
+
+}
+/* msg styles */
+.msg{
+    margin-top: 3rem;
+    background-color: rgb(31, 84, 104);
+    display:inline-block;
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    cursor: pointer;
+}
+.msg:active{
+    opacity: 0.5;
+}
